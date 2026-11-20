@@ -3,7 +3,7 @@ namespace Pbo\Marketplace;
 
 class produk {
     
-    //property
+    //property kode, nama, harga, stok
     private string $kode;
     private string $nama;
     private int $harga;
