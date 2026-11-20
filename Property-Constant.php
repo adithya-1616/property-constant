@@ -9,7 +9,7 @@ class produk {
     private int $harga;
     private int $stok;
 
-    //constant
+    //constan
     public const PAJAK = 0.11;
 
     public function __construct() {
