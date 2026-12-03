@@ -1,24 +1,19 @@
 <?php
-require('./property-constant.php');
+require('./propertyconstant.php');
 
 use Pbo\Marketplace\produk;
 
 //object
-$produk = new produk();
+$produk = new produk('A001', 'Laptop', 1000000, 5);
 
-$produk->setKode('P0001')
-        ->setNama('Laptop')
-        ->setHarga(1000000)
-        ->setStok(5);
 
-//hasil
-echo "Produk: ". $produk->getNama();
+echo "Produk: ". $produk->nama;
 echo "<br/>";
 
-echo "Harga: ". $produk->getHarga();
+echo "Harga: ". $produk->harga;
 echo "<br/>";
 
-echo "Stok: ". $produk->getStok();
+echo "Stok: ". $produk->stok;
 echo "<br/>";
 
 echo "Pajak: ". $produk->pajak(). "%";
