@@ -1,31 +1,33 @@
-
 <?php
 
-use Pbo\Marketplace\Produk;
+use Pbo\Marketplace\ProdukElektronik;
 
-// Panggil file Property Constant
-require_once __DIR__ . '/Property-Constant.php';
+require_once __DIR__ . '/ProdukElektronik.php';
 
-// Object
-$produk = new Produk();
+// Membuat objek
+$produk = new ProdukElektronik();
 
 $produk->setKode('P0001')
        ->setNama('Laptop')
        ->setHarga(10000000)
        ->setStok(5);
 
-// Hasil
+// Menampilkan hasil
 echo "Produk: " . $produk->getNama();
-echo "<br/>";
+echo "<br>";
 
-echo "Harga: Rp. " . $produk->getHarga();
-echo "<br/>";
+echo "Harga: Rp. " . number_format($produk->getHarga(), 0, ',', '.');
+echo "<br>";
 
 echo "Stok: " . $produk->getStok();
-echo "<br/>";
+echo "<br>";
 
 echo "Pajak: " . $produk->pajak() . "%";
-echo "<br/>";
+echo "<br>";
 
-echo "Total harga setelah pajak: Rp. " . $produk->total();
+echo "Total harga setelah pajak: Rp. " . number_format($produk->total(), 0, ',', '.');
+echo "<br>";
 
+echo "Garansi: " . $produk->garansi();
+
+?>
